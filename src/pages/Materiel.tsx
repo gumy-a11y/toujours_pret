@@ -114,6 +114,7 @@ function Partie({ serie, chrono, onRejouer, onQuitter }: { serie: QuestionMateri
               <p className="note">{q.reponse.categorie}, {q.reponse.origine}</p>
               <ul>{q.reponse.indices.map((i) => <li key={i}>{i}</li>)}</ul>
               <p><strong>À ne pas confondre avec {confusion.nom}.</strong> {q.reponse.confusion.difference}</p>
+              <p className="note">Sources : {q.reponse.sources.map((s, i) => <span key={s.url}>{i > 0 && ', '}<a href={s.url} target="_blank" rel="noreferrer">{s.titre}</a></span>)}</p>
             </div>
           )}
         </div>

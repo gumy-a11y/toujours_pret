@@ -11,6 +11,10 @@ export default function Credits() {
       <ul className="credits">
         {acronymes.map((a) => <li key={a.id}><strong>{sigleLisible(a)}</strong> : {a.sources.map((s, i) => <span key={s.url}>{i > 0 && ', '}<a href={s.url} target="_blank" rel="noreferrer">{s.titre}</a></span>)}</li>)}
       </ul>
+      <h2>Indices de reconnaissance</h2>
+      <ul className="credits">
+        {materiels.map((m) => <li key={m.id}><strong>{m.nom}</strong> : {m.sources.map((s, i) => <span key={s.url}>{i > 0 && ', '}<a href={s.url} target="_blank" rel="noreferrer">{s.titre}</a></span>)}</li>)}
+      </ul>
       <h2>Photos</h2>
       {lignes.length === 0 ? <p>Aucune photo installée.</p> : (
         <>

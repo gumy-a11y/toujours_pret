@@ -35,6 +35,7 @@ describe('matériels', () => {
     for (const m of materiels) {
       expect(ids.has(m.confusion.avec)).toBe(true)
       expect(m.confusion.avec).not.toBe(m.id)
+      expect(m.sources.length, m.nom).toBeGreaterThan(0)
     }
   })
 
