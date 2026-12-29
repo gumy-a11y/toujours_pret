@@ -9,7 +9,7 @@ Portail de démonstration d'outils de pédagogie militaire, en français.
 | **[Mission Brief](https://mission-brief-tau.vercel.app/)** | Application séparée, ouverte depuis le portail. |
 
 Démonstrateur personnel, sans lien officiel avec le ministère des Armées. Le contenu vient de sources ouvertes.
-Les significations marquées « À valider » doivent être confirmées par un instructeur.
+Une signification encore incertaine peut porter l’étiquette « À valider ».
 
 ## Lancer le projet
 

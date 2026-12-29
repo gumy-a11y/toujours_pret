@@ -1,1 +1,314 @@
-{}
+{
+  "leclerc": [
+    {
+      "fichier": "leclerc-1.jpg",
+      "auteur": "Pierre-Yves Beaudouin",
+      "licence": "CC BY-SA 4.0",
+      "page": "https://commons.wikimedia.org/wiki/File:Bastille_Day_2014_Paris_-_Motorised_troops_051.jpg",
+      "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+    },
+    {
+      "fichier": "leclerc-2.jpg",
+      "auteur": "Dsgn",
+      "licence": "CC BY-SA 4.0",
+      "page": "https://commons.wikimedia.org/wiki/File:AMX-56_Leclerc.jpg",
+      "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+    }
+  ],
+  "leopard-2": [
+    {
+      "fichier": "leopard-2-1.jpg",
+      "auteur": "powidl",
+      "licence": "Public domain",
+      "page": "https://commons.wikimedia.org/wiki/File:Leo2A6M_li.jpg"
+    },
+    {
+      "fichier": "leopard-2-2.jpg",
+      "auteur": "Owly K",
+      "licence": "CC BY-SA 3.0",
+      "page": "https://commons.wikimedia.org/wiki/File:Leopard_2_A6M.JPG",
+      "licenceUrl": "http://creativecommons.org/licenses/by-sa/3.0/"
+    }
+  ],
+  "m1-abrams": [
+    {
+      "fichier": "m1-abrams-1.jpg",
+      "auteur": "U.S. Army photo by Spc. Andre Gremillion Jr",
+      "licence": "Public domain",
+      "page": "https://commons.wikimedia.org/wiki/File:1-12_Cav_trade_knowledge_with_NATO_partner_on_M1A2_Abrams_(9598761).jpg"
+    },
+    {
+      "fichier": "m1-abrams-2.jpg",
+      "auteur": "U.S. Army 21TSC by Eleanor Prohaska",
+      "licence": "Public domain",
+      "page": "https://commons.wikimedia.org/wiki/File:%27Atlantic_Resolve_rotation_demonstrates_strategic_importance_of_seaport_in_Alexandroupoli,_Greece_(6744952).jpg"
+    }
+  ],
+  "t-72": [
+    {
+      "fichier": "t-72-1.jpg",
+      "auteur": "Ministry of Defence of the Russian Federation",
+      "licence": "CC BY 4.0",
+      "page": "https://commons.wikimedia.org/wiki/File:127th_Motorized_Rifle_Division%27s_T-72B_%26_T-72B_mod._1989_firing_at_the_Sergeyevsky_Training_Ground_(08-04-2020)_07.jpg",
+      "licenceUrl": "https://creativecommons.org/licenses/by/4.0"
+    },
+    {
+      "fichier": "t-72-2.jpg",
+      "auteur": "Ministry of Defence of the Russian Federation",
+      "licence": "CC BY 4.0",
+      "page": "https://commons.wikimedia.org/wiki/File:127th_Motorized_Rifle_Division%27s_T-72B_%26_T-72B_mod._1989_firing_at_the_Sergeyevsky_Training_Ground_(08-04-2020)_04.jpg",
+      "licenceUrl": "https://creativecommons.org/licenses/by/4.0"
+    }
+  ],
+  "t-90": [
+    {
+      "fichier": "t-90-1.jpg",
+      "auteur": "Vitaly V. Kuzmin",
+      "licence": "CC BY-SA 4.0",
+      "page": "https://commons.wikimedia.org/wiki/File:13April-Rehersal-Alabino-20.jpg",
+      "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+    },
+    {
+      "fichier": "t-90-2.jpg",
+      "auteur": "Vovan",
+      "licence": "CC BY 3.0",
+      "page": "https://commons.wikimedia.org/wiki/File:2008_Moscow_May_Parade_Rehearsal_-_T-90_tanks.JPG",
+      "licenceUrl": "https://creativecommons.org/licenses/by/3.0"
+    }
+  ],
+  "vbci": [
+    {
+      "fichier": "vbci-1.jpg",
+      "auteur": "Thomas Bresson",
+      "licence": "CC BY 4.0",
+      "page": "https://commons.wikimedia.org/wiki/File:2018-07-14_11-02-34_defile-belfort.jpg",
+      "licenceUrl": "https://creativecommons.org/licenses/by/4.0"
+    },
+    {
+      "fichier": "vbci-2.jpg",
+      "auteur": "Kaitseliit from Estonia",
+      "licence": "CC BY 2.0",
+      "page": "https://commons.wikimedia.org/wiki/File:-i---i-_(51608941712).jpg",
+      "licenceUrl": "https://creativecommons.org/licenses/by/2.0"
+    }
+  ],
+  "griffon": [
+    {
+      "fichier": "griffon-1.jpg",
+      "auteur": "KyūMaruOtami",
+      "licence": "CC BY 4.0",
+      "page": "https://commons.wikimedia.org/wiki/File:VBMR_Griffon.jpg",
+      "licenceUrl": "https://creativecommons.org/licenses/by/4.0"
+    },
+    {
+      "fichier": "griffon-2.jpg",
+      "auteur": "Kaitseliit from Estonia",
+      "licence": "CC BY 2.0",
+      "page": "https://commons.wikimedia.org/wiki/File:Anna_Muttik_-_Kunda,_Rakvere,_S%C3%B5meru_(50)_(52996316254).jpg",
+      "licenceUrl": "https://creativecommons.org/licenses/by/2.0"
+    }
+  ],
+  "bmp-2": [
+    {
+      "fichier": "bmp-2-1.jpg",
+      "auteur": "Alf van Beem",
+      "licence": "CC0",
+      "page": "https://commons.wikimedia.org/wiki/File:BMP-2_tank_at_the_Open_landmachtdagen_2010.jpg",
+      "licenceUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en"
+    },
+    {
+      "fichier": "bmp-2-2.jpg",
+      "auteur": "David Stanley from Nanaimo, Canada",
+      "licence": "CC BY 2.0",
+      "page": "https://commons.wikimedia.org/wiki/File:Army_Tank_(36891043404).jpg",
+      "licenceUrl": "https://creativecommons.org/licenses/by/2.0"
+    }
+  ],
+  "btr-80": [
+    {
+      "fichier": "btr-80-1.jpg",
+      "auteur": "Aberdeen Proving Ground",
+      "licence": "CC BY 2.0",
+      "page": "https://commons.wikimedia.org/wiki/File:203rd_MI_BN_BTR_80.jpg",
+      "licenceUrl": "https://creativecommons.org/licenses/by/2.0"
+    },
+    {
+      "fichier": "btr-80-2.jpg",
+      "auteur": "U.S. Army photo by Capt. Anthony Kapelka",
+      "licence": "Public domain",
+      "page": "https://commons.wikimedia.org/wiki/File:-Khaan_Quest_2025-_Convoy_Operations_(9123281).jpg"
+    }
+  ],
+  "bradley": [
+    {
+      "fichier": "bradley-1.jpg",
+      "auteur": "Staff Sgt. Richard Wrigley",
+      "licence": "Public domain",
+      "page": "https://commons.wikimedia.org/wiki/File:%27Desert_Rogues%27_spearhead_Army_initiative,_form_partnership_with_Tennessee_Guard_140609-A-CW513-188.jpg"
+    },
+    {
+      "fichier": "bradley-2.jpg",
+      "auteur": "U.S. Army National Guard photo by Sgt. Marcel Pugh",
+      "licence": "Public domain",
+      "page": "https://commons.wikimedia.org/wiki/File:1_Cav_Conduct_a_Table_XII_Gunnery_(4676457).jpg"
+    }
+  ],
+  "jaguar": [
+    {
+      "fichier": "jaguar-1.jpg",
+      "auteur": "Constance Nommick/French Army",
+      "licence": "Licence Ouverte",
+      "page": "https://commons.wikimedia.org/wiki/File:EBRC_Jaguar_(5).jpg",
+      "licenceUrl": "https://www.etalab.gouv.fr/licence-ouverte-open-licence"
+    },
+    {
+      "fichier": "jaguar-2.jpg",
+      "auteur": "ADC Stéphane ROULET/French Army",
+      "licence": "Licence Ouverte",
+      "page": "https://commons.wikimedia.org/wiki/File:EBRC_Jaguar_(7).jpg",
+      "licenceUrl": "https://www.etalab.gouv.fr/licence-ouverte-open-licence"
+    }
+  ],
+  "amx-10-rc": [
+    {
+      "fichier": "amx-10-rc-1.jpg",
+      "auteur": "Ibex73",
+      "licence": "CC BY-SA 4.0",
+      "page": "https://commons.wikimedia.org/wiki/File:After_the_military_parade,_France_(3).jpg",
+      "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+    },
+    {
+      "fichier": "amx-10-rc-2.jpg",
+      "auteur": "Marie-Lan Nguyen",
+      "licence": "CC BY 2.5",
+      "page": "https://commons.wikimedia.org/wiki/File:9th_Light_Armoured_Marine_Brigade_Bastille_Day_2013_Paris_t113951.jpg",
+      "licenceUrl": "https://creativecommons.org/licenses/by/2.5"
+    }
+  ],
+  "vbl": [
+    {
+      "fichier": "vbl-1.jpg",
+      "auteur": "Vitaly V. Kuzmin",
+      "licence": "CC BY-SA 4.0",
+      "page": "https://commons.wikimedia.org/wiki/File:Interpolitex_2013_(534-29)_(cropped).jpg",
+      "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+    },
+    {
+      "fichier": "vbl-2.jpg",
+      "auteur": "Vitaly V. Kuzmin",
+      "licence": "CC BY-SA 4.0",
+      "page": "https://commons.wikimedia.org/wiki/File:Interpolitex_2013_(534-31).jpg",
+      "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+    }
+  ],
+  "caesar": [
+    {
+      "fichier": "caesar-1.jpg",
+      "auteur": "Ministry of Defence of Ukraine",
+      "licence": "CC BY 4.0",
+      "page": "https://commons.wikimedia.org/wiki/File:Caesar_5.jpg",
+      "licenceUrl": "https://creativecommons.org/licenses/by/4.0"
+    },
+    {
+      "fichier": "caesar-2.jpg",
+      "auteur": "Ministry of Defence of Ukraine",
+      "licence": "CC BY 4.0",
+      "page": "https://commons.wikimedia.org/wiki/File:Caesar_2.jpg",
+      "licenceUrl": "https://creativecommons.org/licenses/by/4.0"
+    }
+  ],
+  "bm-21": [
+    {
+      "fichier": "bm-21-1.jpg",
+      "auteur": "jeka3000",
+      "licence": "Public domain",
+      "page": "https://commons.wikimedia.org/wiki/File:1372_bm_21_grad.JPG"
+    },
+    {
+      "fichier": "bm-21-2.jpg",
+      "auteur": "Historiador09NI",
+      "licence": "CC BY-SA 4.0",
+      "page": "https://commons.wikimedia.org/wiki/File:BM-21_%22Grad%22_-_Nicaragua.jpg",
+      "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+    }
+  ],
+  "2s19": [
+    {
+      "fichier": "2s19-1.jpg",
+      "auteur": "Vitaly V. Kuzmin",
+      "licence": "CC BY-SA 4.0",
+      "page": "https://commons.wikimedia.org/wiki/File:2S19_Msta-S_3.jpg",
+      "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+    },
+    {
+      "fichier": "2s19-2.jpg",
+      "auteur": "Николай Путин",
+      "licence": "Public domain",
+      "page": "https://commons.wikimedia.org/wiki/File:Msta-S.jpg"
+    }
+  ],
+  "tigre": [
+    {
+      "fichier": "tigre-1.jpg",
+      "auteur": "bibi95",
+      "licence": "CC BY 2.0",
+      "page": "https://commons.wikimedia.org/wiki/File:Exposition_-_Les_100_ans_de_l%27a%C3%A9rospatiale_-_Paris_-_4_Octobre_2008_(2913762509).jpg",
+      "licenceUrl": "https://creativecommons.org/licenses/by/2.0"
+    },
+    {
+      "fichier": "tigre-2.jpg",
+      "auteur": "bibi95",
+      "licence": "CC BY 2.0",
+      "page": "https://commons.wikimedia.org/wiki/File:Exposition_-_Les_100_ans_de_l%27a%C3%A9rospatiale_-_Paris_-_4_Octobre_2008_(2914608058).jpg",
+      "licenceUrl": "https://creativecommons.org/licenses/by/2.0"
+    }
+  ],
+  "nh90": [
+    {
+      "fichier": "nh90-1.jpg",
+      "auteur": "Jerry Gunner from Lincoln, UK",
+      "licence": "CC BY 2.0",
+      "page": "https://commons.wikimedia.org/wiki/File:F-ZWTI_NH.90_prototype_(3217161683).jpg",
+      "licenceUrl": "https://creativecommons.org/licenses/by/2.0"
+    },
+    {
+      "fichier": "nh90-2.jpg",
+      "auteur": "Sheba Also",
+      "licence": "CC BY-SA 2.0",
+      "page": "https://commons.wikimedia.org/wiki/File:Helicopter_from_Brisbane_loop-1and_(cropped).jpg",
+      "licenceUrl": "https://creativecommons.org/licenses/by-sa/2.0"
+    }
+  ],
+  "mi-24": [
+    {
+      "fichier": "mi-24-1.jpg",
+      "auteur": "Jakub Hałun",
+      "licence": "CC BY-SA 4.0",
+      "page": "https://commons.wikimedia.org/wiki/File:20110827_Mi-24_Radom_Air_Show_2011_8612.jpg",
+      "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+    },
+    {
+      "fichier": "mi-24-2.jpg",
+      "auteur": "Jakub Hałun",
+      "licence": "CC BY-SA 4.0",
+      "page": "https://commons.wikimedia.org/wiki/File:20110827_Mi-24_Radom_Air_Show_8611.jpg",
+      "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+    }
+  ],
+  "ka-52": [
+    {
+      "fichier": "ka-52-1.jpg",
+      "auteur": "Alexey Yereshko.",
+      "licence": "CC BY 4.0",
+      "page": "https://commons.wikimedia.org/wiki/File:Aviadarts2018-02.jpg",
+      "licenceUrl": "https://creativecommons.org/licenses/by/4.0"
+    },
+    {
+      "fichier": "ka-52-2.jpg",
+      "auteur": "Aeroprints.com",
+      "licence": "CC BY-SA 3.0",
+      "page": "https://commons.wikimedia.org/wiki/File:96_Yellow_Kamov_Ka-52_Russian_Air_Force_(8019185312).jpg",
+      "licenceUrl": "https://creativecommons.org/licenses/by-sa/3.0"
+    }
+  ]
+}
