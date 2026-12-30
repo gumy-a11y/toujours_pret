@@ -1,22 +1,25 @@
 import { useState } from 'react'
 import type { Acronyme } from '../data/acronymes'
 import { melanger } from '../lib/quiz'
+import type { Suite } from './Suite'
 
 /** Retrouver l'ordre des éléments sans l'aide des lettres. */
-export default function Ordre({ a }: { a: Acronyme }) {
+export default function Ordre({ a, suite }: { a: Acronyme; suite?: Suite }) {
   const nouveau = () => melanger(a.lettres.map((_, i) => i))
   const [propositions, setPropositions] = useState(nouveau)
   const [place, setPlace] = useState(0)
   const [erreur, setErreur] = useState<number | null>(null)
   const [erreurs, setErreurs] = useState(0)
+  /** Places trouvées seulement après une erreur. */
+  const [rates, setRates] = useState<ReadonlySet<number>>(new Set())
   const fini = place === a.lettres.length
 
   function choisir(i: number) {
     if (i === place) { setPlace(place + 1); setErreur(null) }
-    else { setErreur(i); setErreurs(erreurs + 1) }
+    else { setErreur(i); setErreurs(erreurs + 1); setRates(new Set([...rates, place])) }
   }
   function recommencer() {
-    setPropositions(nouveau()); setPlace(0); setErreur(null); setErreurs(0)
+    setPropositions(nouveau()); setPlace(0); setErreur(null); setErreurs(0); setRates(new Set())
   }
 
   return (
@@ -28,7 +31,13 @@ export default function Ordre({ a }: { a: Acronyme }) {
       {fini ? (
         <div className="question" role="status">
           <h2>{erreurs === 0 ? 'Ordre parfait' : `Ordre retrouvé, avec ${erreurs} erreur${erreurs > 1 ? 's' : ''}`}</h2>
-          <div className="boutons"><button type="button" className="principal" onClick={recommencer}>Recommencer</button></div>
+          <div className="boutons">
+            {suite ? (
+              <button type="button" className="principal" autoFocus onClick={() => suite.continuer(a.lettres.length - rates.size)}>{suite.libelle}</button>
+            ) : (
+              <button type="button" className="principal" onClick={recommencer}>Recommencer</button>
+            )}
+          </div>
         </div>
       ) : (
         <>

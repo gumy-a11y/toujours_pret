@@ -3,7 +3,7 @@ import { acronymes, sigleLisible } from '../data/acronymes'
 import { materiels } from '../data/materiels'
 import photos from '../data/photos.json'
 import { existsSync } from 'node:fs'
-import { melanger, preparerCas, preparerSerie } from './quiz'
+import { melanger, preparerCas, preparerSerie, preparerSession } from './quiz'
 
 describe('acronymes', () => {
   it.each(acronymes)('$sigle : une signification par lettre, dans l’ordre', (a) => {
@@ -68,6 +68,15 @@ describe('séries', () => {
   it('n’interroge que sur les matériels qui ont une photo', () => {
     const serie = preparerSerie(materiels, (id) => (id === 'leclerc' ? 1 : 0), { nombre: 10 })
     expect(serie.map((q) => q.reponse.id)).toEqual(['leclerc'])
+  })
+
+  it('une session passe chaque acronyme une fois et mêle les deux exercices', () => {
+    for (let n = 0; n < 50; n++) {
+      const s = preparerSession(acronymes)
+      expect(new Set(s.map((e) => e.acronyme.id)).size).toBe(acronymes.length)
+      const recites = s.filter((e) => e.exercice === 'reciter').length
+      expect(Math.abs(recites - (s.length - recites))).toBeLessThanOrEqual(1)
+    }
   })
 
   it('un cas concret couvre toutes les lettres', () => {

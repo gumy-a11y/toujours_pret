@@ -5,7 +5,8 @@ export default function Acronymes() {
   return (
     <div className="page">
       <h1>Acronymes</h1>
-      <p className="chapeau">Choisissez un sigle pour lire sa fiche et vous entraîner.</p>
+      <p className="chapeau">Révisez-les tous dans le désordre, ou choisissez un sigle pour lire sa fiche et vous entraîner.</p>
+      <p className="lancer"><Link className="bouton" to="/acronymes/reviser">Réviser les acronymes</Link></p>
       <ul className="liste-sigles">
         {acronymes.map((a) => (
           <li key={a.id}>

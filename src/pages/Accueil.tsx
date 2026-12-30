@@ -28,13 +28,13 @@ export default function Accueil() {
       </section>
 
       <section className="outils" aria-label="Les outils">
-        <Link className="outil" to="/acronymes">
+        <Link className="outil" to="/acronymes/reviser">
           <div className="outil-visuel visuel-sigles" aria-hidden="true">
             {acronymes.slice(0, 4).map((a) => <span key={a.id}>{a.sigle}</span>)}
           </div>
           <div className="outil-texte">
             <h2>Acronymes</h2>
-            <p>{acronymes.length} moyens mnémotechniques, à réciter, à remettre en ordre, puis à appliquer sur un cas concret.</p>
+            <p>{acronymes.length} moyens mnémotechniques qui défilent au hasard, à réciter ou à remettre en ordre. Fiche et cas concret à portée de main, score à la fin.</p>
             <span className="action">Réviser les acronymes</span>
           </div>
         </Link>

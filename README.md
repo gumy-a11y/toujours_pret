@@ -4,7 +4,7 @@ Portail de démonstration d'outils de pédagogie militaire, en français.
 
 | Outil | Contenu |
 | --- | --- |
-| **Acronymes** | DDRO, DPIF, PATRACDR, FOMECBLOT, PP GARD COCOME, SAFE MARCHE RYAN, CEVITAL. Fiche, récitation, remise en ordre et cas concret. |
+| **Acronymes** | DDRO, DPIF, PATRACDR, FOMECBLOT, PP GARD COCOME, SAFE MARCHE RYAN, CEVITAL. Session de révision au hasard avec score final non enregistré, ou travail sigle par sigle : fiche, récitation, remise en ordre et cas concret. |
 | **Reconnaissance de matériel** | Quiz sur photos libres, chronométré ou non, avec un corrigé qui explique les détails à regarder et la confusion la plus fréquente. |
 | **[Mission Brief](https://mission-brief-tau.vercel.app/)** | Application séparée, ouverte depuis le portail. |
 

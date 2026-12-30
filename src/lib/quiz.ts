@@ -60,3 +60,12 @@ export function preparerCas(a: Acronyme, hasard: Hasard = Math.random): Question
     return { index, lettre, choix: melanger([lettre, ...leurres], hasard).map((l) => l.sens) }
   })
 }
+
+export type Exercice = 'reciter' | 'ordre'
+
+/** Tous les acronymes dans le désordre, avec les deux exercices répartis au hasard à parts égales. */
+export function preparerSession(tous: readonly Acronyme[], hasard: Hasard = Math.random): { acronyme: Acronyme; exercice: Exercice }[] {
+  const decalage = hasard() < 0.5 ? 0 : 1
+  const exercices = melanger(tous.map((_, i): Exercice => ((i + decalage) % 2 ? 'ordre' : 'reciter')), hasard)
+  return melanger(tous, hasard).map((acronyme, i) => ({ acronyme, exercice: exercices[i]! }))
+}

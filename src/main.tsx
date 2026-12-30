@@ -10,6 +10,7 @@ import './styles.css'
 import Accueil from './pages/Accueil'
 import Acronymes from './pages/Acronymes'
 import FicheAcronyme from './pages/FicheAcronyme'
+import Revision from './pages/Revision'
 import Materiel from './pages/Materiel'
 import Credits from './pages/Credits'
 import { MISSION_BRIEF } from './config'
@@ -36,6 +37,7 @@ function App() {
         <Routes>
           <Route path="/" element={<Accueil />} />
           <Route path="/acronymes" element={<Acronymes />} />
+          <Route path="/acronymes/reviser" element={<Revision />} />
           <Route path="/acronymes/:id" element={<FicheAcronyme />} />
           <Route path="/materiel" element={<Materiel />} />
           <Route path="/credits" element={<Credits />} />

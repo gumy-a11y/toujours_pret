@@ -1,14 +1,15 @@
 import { useState } from 'react'
 import type { Acronyme } from '../data/acronymes'
 import Sigle from './Sigle'
+import type { Suite } from './Suite'
 
 /** Récitation : les lettres ratées reviennent en fin de pile jusqu'à être sues. */
-export default function Reciter({ a }: { a: Acronyme }) {
+export default function Reciter({ a, suite }: { a: Acronyme; suite?: Suite }) {
   const depart = () => a.lettres.map((_, i) => i)
   const [pile, setPile] = useState(depart)
   const [visible, setVisible] = useState(false)
   const [acquis, setAcquis] = useState<ReadonlySet<number>>(new Set())
-  const [reprises, setReprises] = useState(0)
+  const [rates, setRates] = useState<ReadonlySet<number>>(new Set())
 
   const i = pile[0]
   const lettre = i === undefined ? undefined : a.lettres[i]
@@ -20,13 +21,13 @@ export default function Reciter({ a }: { a: Acronyme }) {
       setAcquis(new Set([...acquis, i]))
       setPile(pile.slice(1))
     } else {
-      setReprises(reprises + 1)
+      setRates(new Set([...rates, i]))
       setPile([...pile.slice(1), i])
     }
   }
 
   function recommencer() {
-    setPile(depart()); setAcquis(new Set()); setReprises(0); setVisible(false)
+    setPile(depart()); setAcquis(new Set()); setRates(new Set()); setVisible(false)
   }
 
   return (
@@ -54,9 +55,15 @@ export default function Reciter({ a }: { a: Acronyme }) {
         </>
       ) : (
         <div className="question" role="status">
-          <h2>{reprises === 0 ? 'Récité sans faute' : 'Toutes les lettres sont sues'}</h2>
-          {reprises > 0 && <p>{reprises === 1 ? 'Une lettre a dû être revue.' : `Il a fallu ${reprises} reprises.`}</p>}
-          <div className="boutons"><button type="button" className="principal" onClick={recommencer}>Recommencer</button></div>
+          <h2>{rates.size === 0 ? 'Récité sans faute' : 'Toutes les lettres sont sues'}</h2>
+          {rates.size > 0 && <p>{rates.size === 1 ? 'Une lettre a dû être revue.' : `${rates.size} lettres ont dû être revues.`}</p>}
+          <div className="boutons">
+            {suite ? (
+              <button type="button" className="principal" autoFocus onClick={() => suite.continuer(a.lettres.length - rates.size)}>{suite.libelle}</button>
+            ) : (
+              <button type="button" className="principal" onClick={recommencer}>Recommencer</button>
+            )}
+          </div>
         </div>
       )}
     </div>
