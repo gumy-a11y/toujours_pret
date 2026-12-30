@@ -27,6 +27,7 @@ Pour le mettre en ligne avec Vercel, il suffit d'importer le dépôt, Vite est d
 
 - `src/data/acronymes.ts` : sigles, significations, exemples et sources. `accepte` liste les autres formulations admises à l’écrit. `aValider` affiche l'étiquette « À valider ».
 - `src/data/materiels.ts` : matériels, indices de reconnaissance, confusions et sources.
+- `src/data/utilisateurs.ts` : pays d'emploi actuels de chaque matériel, avec la date de vérification à changer à chaque mise à jour.
 - `src/data/photos.json` et `public/photos/` : photos, avec auteur, licence et page d'origine. Un matériel sans photo n'est pas proposé dans le quiz.
 
 Les tests vérifient la cohérence de ces fichiers : une signification par lettre, pas de réponse dans l'exemple, un crédit pour chaque photo.

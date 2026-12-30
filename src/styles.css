@@ -129,6 +129,9 @@ button { font: 500 1.0625rem/1.3 Barlow, sans-serif; color: var(--encre); }
 .chrono[data-court] { color: var(--rouge); }
 .corrige { display: grid; gap: .5rem; }
 .corrige ul { margin: 0; padding-left: 1.2rem; }
+.pays { display: grid; gap: .35rem; margin-top: .5rem; padding-top: .75rem; border-top: 1px solid var(--courbe); }
+.pays h3, .pays p { margin: 0; }
+.pays summary { cursor: pointer; padding-block: .3rem; }
 .a-revoir { list-style: none; margin: 1.5rem 0; padding: 0; display: grid; gap: 1.25rem; }
 .a-revoir li { display: grid; grid-template-columns: 11rem 1fr; gap: 1.25rem; align-items: start; }
 .a-revoir img { width: 100%; aspect-ratio: 3 / 2; object-fit: cover; border-radius: 4px; }

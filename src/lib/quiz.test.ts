@@ -1,6 +1,7 @@
 import { describe, expect, it } from 'vitest'
 import { acronymes, sigleLisible } from '../data/acronymes'
 import { materiels } from '../data/materiels'
+import { utilisateurs } from '../data/utilisateurs'
 import photos from '../data/photos.json'
 import { existsSync } from 'node:fs'
 import { melanger, preparerCas, preparerSerie, preparerSession } from './quiz'
@@ -36,6 +37,16 @@ describe('matériels', () => {
       expect(ids.has(m.confusion.avec)).toBe(true)
       expect(m.confusion.avec).not.toBe(m.id)
       expect(m.sources.length, m.nom).toBeGreaterThan(0)
+    }
+  })
+
+  it('ont des pays d’emploi sourcés, sans doublon ni pays à la fois confirmé et à confirmer', () => {
+    expect(new Set(Object.keys(utilisateurs))).toEqual(ids)
+    for (const [id, u] of Object.entries(utilisateurs)) {
+      const tous = [...u.pays, ...(u.aConfirmer ?? [])]
+      expect(u.pays.length, id).toBeGreaterThan(0)
+      expect(new Set(tous).size, id).toBe(tous.length)
+      expect(u.sources.length, id).toBeGreaterThan(0)
     }
   })
 
